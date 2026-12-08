@@ -66,6 +66,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://huum.eu/ (inline SVG of the header link 'HUUM logo', saved as is to assets/logo.svg, drawn in black by default); no terms, brand or press page found (warranty and privacy policy only, nothing on logos); holder: HUUM OÜ, read in the privacy policy (https://huum.eu/privacy-policy/), footer © HUUM 2026.
+
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and `docker_image` (`ghcr.io/lm1lc3n7/gladys-huum:0.1.0`); the
   first patch release gives 0.1.1.

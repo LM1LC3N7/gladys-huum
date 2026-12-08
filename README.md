@@ -79,3 +79,5 @@ touches the network.
 Apache-2.0 (see `LICENSE`). The Huum client is a JavaScript port of parts of
 the `huum` Python library (MIT, Frank Wickström): see
 `THIRD_PARTY_NOTICES.md`.
+
+HUUM and its logo are trademarks of HUUM OÜ. This integration is unofficial and is not affiliated with, endorsed or sponsored by HUUM OÜ.

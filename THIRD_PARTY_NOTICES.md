@@ -38,3 +38,5 @@ SOFTWARE.
 
 The runtime dependency `@gladysassistant/integration-sdk` is installed from
 npm with its own license.
+
+HUUM and its logo are trademarks of HUUM OÜ. This integration is unofficial and is not affiliated with, endorsed or sponsored by HUUM OÜ.

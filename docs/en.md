@@ -112,3 +112,5 @@ the password.
 
 Based on the huum Python library (MIT, frwickst/pyhuum), ported to
 JavaScript: see `THIRD_PARTY_NOTICES.md`.
+
+HUUM and its logo are trademarks of HUUM OÜ. This integration is unofficial and is not affiliated with, endorsed or sponsored by HUUM OÜ.

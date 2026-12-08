@@ -118,3 +118,5 @@ Ni adresse e-mail ni mot de passe.
 
 Basée sur la bibliothèque Python huum (MIT, frwickst/pyhuum), portée en
 JavaScript : voir `THIRD_PARTY_NOTICES.md`.
+
+HUUM et son logo sont des marques de HUUM OÜ. Cette intégration est non officielle, sans lien avec HUUM OÜ ni approuvée par HUUM OÜ.
